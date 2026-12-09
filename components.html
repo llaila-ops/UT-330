@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Component Shelf</title><link rel="stylesheet" href="css/style.css"></head>
+<body><div class="site-shell"><a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="brand-row">
+    <div>
+      <div class="brand">myUT330.space</div>
+      <div class="tagline">a personal corner of the web</div>
+    </div>
+    <div class="small">Online now</div>
+  </div>
+  <nav class="main-nav" aria-label="Primary">
+    <ul><li><a href="index.html">Profile</a></li><li><a href="pages/about.html">About</a></li><li><a href="pages/blog.html">Blog</a></li><li><a href="pages/friends.html">Friends</a></li><li><a href="components.html" aria-current="page">Components</a></li><li><a href="pages/playground.html">Playground</a></li></ul>
+  </nav>
+</header>
+<main id="main" style="padding:1rem">
+<h1 class="page-title">Component Shelf</h1>
+<p class="lede">Preview a part. Copy its HTML. Paste it into a page. Change the words and links.</p>
+
+<section class="component">
+  <h2>Navigation</h2>
+  <div class="component-preview"><nav class="main-nav" aria-label="Section navigation">
+  <ul>
+    <li><a href="index.html" aria-current="page">Profile</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="blog.html">Blog</a></li>
+  </ul>
+</nav></div>
+  <div class="code-wrap">
+    <div class="code-toolbar"><button class="button" type="button" data-copy="code-1">Copy code</button></div>
+    <pre><code id="code-1">&lt;nav class="main-nav" aria-label="Section navigation"&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;a href="index.html" aria-current="page"&gt;Profile&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="about.html"&gt;About&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="blog.html"&gt;Blog&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/nav&gt;</code></pre>
+  </div>
+</section>
+<section class="component">
+  <h2>Panel / window</h2>
+  <div class="component-preview"><section class="panel">
+  <h2 class="panel-title">Section title</h2>
+  <div class="panel-body">
+    <p>Put related content here.</p>
+  </div>
+</section></div>
+  <div class="code-wrap">
+    <div class="code-toolbar"><button class="button" type="button" data-copy="code-2">Copy code</button></div>
+    <pre><code id="code-2">&lt;section class="panel"&gt;
+  &lt;h2 class="panel-title"&gt;Section title&lt;/h2&gt;
+  &lt;div class="panel-body"&gt;
+    &lt;p&gt;Put related content here.&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/section&gt;</code></pre>
+  </div>
+</section>
+<section class="component">
+  <h2>Status box</h2>
+  <div class="component-preview"><section class="status" aria-labelledby="status-heading">
+  <strong id="status-heading">Your Name is...</strong>
+  <span>writing something here.</span>
+</section></div>
+  <div class="code-wrap">
+    <div class="code-toolbar"><button class="button" type="button" data-copy="code-3">Copy code</button></div>
+    <pre><code id="code-3">&lt;section class="status" aria-labelledby="status-heading"&gt;
+  &lt;strong id="status-heading"&gt;Your Name is...&lt;/strong&gt;
+  &lt;span&gt;writing something here.&lt;/span&gt;
+&lt;/section&gt;</code></pre>
+  </div>
+</section>
+<section class="component">
+  <h2>Friend grid</h2>
+  <div class="component-preview"><div class="friend-grid">
+  <div class="friend"><div class="avatar">01</div><a href="#">Friend one</a></div>
+  <div class="friend"><div class="avatar">02</div><a href="#">Friend two</a></div>
+  <div class="friend"><div class="avatar">03</div><a href="#">Friend three</a></div>
+  <div class="friend"><div class="avatar">04</div><a href="#">Friend four</a></div>
+</div></div>
+  <div class="code-wrap">
+    <div class="code-toolbar"><button class="button" type="button" data-copy="code-4">Copy code</button></div>
+    <pre><code id="code-4">&lt;div class="friend-grid"&gt;
+  &lt;div class="friend"&gt;&lt;div class="avatar"&gt;01&lt;/div&gt;&lt;a href="#"&gt;Friend one&lt;/a&gt;&lt;/div&gt;
+  &lt;div class="friend"&gt;&lt;div class="avatar"&gt;02&lt;/div&gt;&lt;a href="#"&gt;Friend two&lt;/a&gt;&lt;/div&gt;
+  &lt;div class="friend"&gt;&lt;div class="avatar"&gt;03&lt;/div&gt;&lt;a href="#"&gt;Friend three&lt;/a&gt;&lt;/div&gt;
+  &lt;div class="friend"&gt;&lt;div class="avatar"&gt;04&lt;/div&gt;&lt;a href="#"&gt;Friend four&lt;/a&gt;&lt;/div&gt;
+&lt;/div&gt;</code></pre>
+  </div>
+</section>
+<section class="component">
+  <h2>Hit counter</h2>
+  <div class="component-preview"><div class="hit-counter" aria-label="Visitor count 001337">
+  <span>0</span><span>0</span><span>1</span><span>3</span><span>3</span><span>7</span>
+</div></div>
+  <div class="code-wrap">
+    <div class="code-toolbar"><button class="button" type="button" data-copy="code-5">Copy code</button></div>
+    <pre><code id="code-5">&lt;div class="hit-counter" aria-label="Visitor count 001337"&gt;
+  &lt;span&gt;0&lt;/span&gt;&lt;span&gt;0&lt;/span&gt;&lt;span&gt;1&lt;/span&gt;&lt;span&gt;3&lt;/span&gt;&lt;span&gt;3&lt;/span&gt;&lt;span&gt;7&lt;/span&gt;
+&lt;/div&gt;</code></pre>
+  </div>
+</section>
+<section class="component">
+  <h2>Badge row</h2>
+  <div class="component-preview"><div class="badge-row">
+  <span class="badge">HTML</span>
+  <span class="badge">MUSIC</span>
+  <span class="badge">DESIGN</span>
+</div></div>
+  <div class="code-wrap">
+    <div class="code-toolbar"><button class="button" type="button" data-copy="code-6">Copy code</button></div>
+    <pre><code id="code-6">&lt;div class="badge-row"&gt;
+  &lt;span class="badge"&gt;HTML&lt;/span&gt;
+  &lt;span class="badge"&gt;MUSIC&lt;/span&gt;
+  &lt;span class="badge"&gt;DESIGN&lt;/span&gt;
+&lt;/div&gt;</code></pre>
+  </div>
+</section>
+<section class="component">
+  <h2>Notice</h2>
+  <div class="component-preview"><div class="notice">
+  <strong>Under construction</strong>
+  <p>Put an important note here.</p>
+</div></div>
+  <div class="code-wrap">
+    <div class="code-toolbar"><button class="button" type="button" data-copy="code-7">Copy code</button></div>
+    <pre><code id="code-7">&lt;div class="notice"&gt;
+  &lt;strong&gt;Under construction&lt;/strong&gt;
+  &lt;p&gt;Put an important note here.&lt;/p&gt;
+&lt;/div&gt;</code></pre>
+  </div>
+</section>
+<section class="component">
+  <h2>Blog post</h2>
+  <div class="component-preview"><article class="blog-post">
+  <h3>Post title</h3>
+  <p class="post-meta">September 2026</p>
+  <p>Write something here.</p>
+</article></div>
+  <div class="code-wrap">
+    <div class="code-toolbar"><button class="button" type="button" data-copy="code-8">Copy code</button></div>
+    <pre><code id="code-8">&lt;article class="blog-post"&gt;
+  &lt;h3&gt;Post title&lt;/h3&gt;
+  &lt;p class="post-meta"&gt;September 2026&lt;/p&gt;
+  &lt;p&gt;Write something here.&lt;/p&gt;
+&lt;/article&gt;</code></pre>
+  </div>
+</section>
+<section class="component">
+  <h2>Guestbook comment</h2>
+  <div class="component-preview"><div class="comment">
+  <strong>Visitor name</strong>
+  <span>Guestbook message.</span>
+</div></div>
+  <div class="code-wrap">
+    <div class="code-toolbar"><button class="button" type="button" data-copy="code-9">Copy code</button></div>
+    <pre><code id="code-9">&lt;div class="comment"&gt;
+  &lt;strong&gt;Visitor name&lt;/strong&gt;
+  &lt;span&gt;Guestbook message.&lt;/span&gt;
+&lt;/div&gt;</code></pre>
+  </div>
+</section>
+<section class="component">
+  <h2>Button-style link</h2>
+  <div class="component-preview"><a class="button-link" href="about.html">Read more</a></div>
+  <div class="code-wrap">
+    <div class="code-toolbar"><button class="button" type="button" data-copy="code-10">Copy code</button></div>
+    <pre><code id="code-10">&lt;a class="button-link" href="about.html"&gt;Read more&lt;/a&gt;</code></pre>
+  </div>
+</section>
+<section class="component">
+  <h2>Scrolling announcement</h2>
+  <div class="component-preview"><div class="marquee-box" aria-label="Announcement">
+  <span>★ Replace this with an announcement ★</span>
+</div></div>
+  <div class="code-wrap">
+    <div class="code-toolbar"><button class="button" type="button" data-copy="code-11">Copy code</button></div>
+    <pre><code id="code-11">&lt;div class="marquee-box" aria-label="Announcement"&gt;
+  &lt;span&gt;★ Replace this with an announcement ★&lt;/span&gt;
+&lt;/div&gt;</code></pre>
+  </div>
+</section>
+<section class="component">
+  <h2>Music embed placeholder</h2>
+  <div class="component-preview"><div class="music-placeholder">
+  <div>
+    <strong>Paste Spotify or Apple Music embed iframe here</strong>
+  </div>
+</div></div>
+  <div class="code-wrap">
+    <div class="code-toolbar"><button class="button" type="button" data-copy="code-12">Copy code</button></div>
+    <pre><code id="code-12">&lt;div class="music-placeholder"&gt;
+  &lt;div&gt;
+    &lt;strong&gt;Paste Spotify or Apple Music embed iframe here&lt;/strong&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+  </div>
+</section>
+</main><footer class="site-footer">
+  <p>Made with HTML + CSS.</p>
+</footer></div><script src="js/components.js"></script></body></html>
